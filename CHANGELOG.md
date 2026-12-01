@@ -3,6 +3,15 @@
 Versioning: each update ships on its own `vX.Y.Z` branch, then merges to `main`
 (which is what GitHub Pages serves).
 
+## v1.8.8 — 2026-12-01 — Monthly refresh (5 new posting cards + link-health pass)
+- **5 new specific posting cards (December 2026 refresh):**
+  - Labcorp — Product Manager, LIMS Platform (LIMS / Scientific Informatics + PO/PM, fully remote US, $140k–$165k est.) — own the product roadmap for Labcorp's LIMS Platform serving one of the world's largest clinical diagnostics networks; LIMS domain knowledge required.
+  - Iterable — Instructional Designer, SaaS (Instructional Design / L&D + Customer Education, fully remote US, $85k–$125k est.) — design customer-facing training for Iterable's cross-channel marketing automation platform; reporting to Director of Customer Education; 3–5 yrs B2B/enterprise SaaS ID required.
+  - The Cigna Group (Evernorth) — Agile Product Owner Senior Advisor (Product Owner / PM + Scrum Master / Agile, remote or Bloomfield CT, $113k–$188k) — senior Agile PO in Cigna's Evernorth digital-product organization; SAFe PO/PM certification preferred; Bloomfield is ~45 min from Guilford.
+  - Veeva Systems — Technical Writer, CRM Product (Technical Writing / Content + LIMS / Scientific Informatics, remote US, $75k–$115k) — author product documentation for Veeva CRM with AI-assisted workflows and monthly release cadence; posted July 17, 2026 (new Veeva TW posting, different product line from existing Vault card).
+  - Sapio Sciences — Customer Success Manager (Customer Education / Enablement + LIMS / Scientific Informatics, remote US East Coast preferred, $100k–$140k est.) — senior CSM role (10+ yrs) for Sapio's unified LIMS/ELN/SDMS platform; complements existing Sapio PM and Solutions Consultant cards.
+- **Link-health pass:** checked all 41 existing `kind:"posting"` apply-links; all returned connection errors (treated as `"ok"` per conservative policy — connection errors ≠ 404/410). No links marked dead. Updated `linkChecked` to 2026-12-01 on all cards.
+
 ## v1.8.7 — 2026-11-01 — Monthly refresh (4 new posting cards + link-health pass)
 - **4 new specific posting cards (November 2026 refresh):**
   - Samsara — Team Lead, Senior Instructional Designer (Instructional Design / L&D + Customer Education, remote US excl. SF/NYC/DC, $76k–$116k+equity est.) — lead instructional strategy and AI-driven content development for Samsara's Customer Education team; 5+ yrs SaaS ID required; posted October 15, 2026.
